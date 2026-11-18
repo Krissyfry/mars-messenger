@@ -1,0 +1,4 @@
+node_modules/
+dist/
+learning-copy/
+.DS_Store
