@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960">
+  <rect width="1440" height="960" fill="#ff0000"/>
+  <rect x="224" y="92" width="1000" height="780" rx="10" fill="#a90012"/>
+  <rect x="214" y="82" width="1000" height="780" rx="8" fill="#050805" stroke="#39ff14" stroke-width="4"/>
+  <rect x="216" y="84" width="996" height="91" fill="#080c08"/>
+  <path d="M214 174H1214" stroke="#39ff14" stroke-width="3"/>
+  <text x="250" y="133" font-family="Courier New,monospace" font-size="20" fill="#39ff14">Room: mars-room</text>
+  <text x="600" y="133" font-family="Courier New,monospace" font-size="18" fill="#39ff14">Connected</text>
+  <text x="800" y="133" font-family="Courier New,monospace" font-size="16" fill="#39ff14">Give your friend this room code.</text>
+  <rect x="218" y="176" width="992" height="586" fill="#050805"/>
+  <rect x="252" y="214" width="415" height="108" rx="4" fill="#0d160d" stroke="#267a20"/>
+  <text x="270" y="240" font-family="Courier New,monospace" font-size="20" fill="#8aff78">Nova</text>
+  <rect x="270" y="254" width="245" height="40" rx="3" fill="#000000" stroke="#39ff14"/>
+  <text x="283" y="279" font-family="Courier New,monospace" font-size="20" fill="#39ff14">Listen to message</text>
+  <rect x="252" y="342" width="415" height="124" rx="4" fill="#0d160d" stroke="#267a20"/>
+  <text x="270" y="368" font-family="Courier New,monospace" font-size="20" fill="#8aff78">Nova</text>
+  <text x="270" y="404" font-family="Courier New,monospace" font-size="18" fill="#39ff14">Your words appear here</text>
+  <text x="270" y="427" font-family="Courier New,monospace" font-size="18" fill="#39ff14">after the voice finishes.</text>
+  <rect x="648" y="659" width="520" height="82" rx="4" fill="#080c08" stroke="#267a20"/>
+  <text x="674" y="706" font-family="Courier New,monospace" font-size="19" fill="#82ff70">Type a message...</text>
+  <rect x="1034" y="678" width="112" height="44" rx="3" fill="#000000" stroke="#39ff14"/>
+  <text x="1068" y="705" font-family="Courier New,monospace" font-size="18" fill="#39ff14">Send</text>
+  <path d="M214 762H1214" stroke="#39ff14" stroke-width="3"/>
+  <text x="250" y="817" font-family="Courier New,monospace" font-size="20" fill="#82ff70">Live room · example messages shown</text>
+</svg>
